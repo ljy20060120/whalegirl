@@ -1,0 +1,38 @@
+# ===== DeepSeek 鲸鱼娘 配置模板 =====
+# 使用方法：把本文件复制为 config.ini 并放到程序目录。
+# 注意：真实的 config.ini 已被 .gitignore 排除，不会提交到仓库。
+
+# 数据库路径。留空则默认读取 %USERPROFILE%\.cc-switch\cc-switch.db
+db_path=
+
+# 面板是否显示：1 显示 / 0 隐藏
+panel_visible=1
+
+# 窗口初始位置
+window_x=700
+window_y=120
+
+# 显示宠物数量
+pets=0
+
+# 余额低于该值时提醒
+balance_low=5
+
+# ===== 功能开关：1 开启 / 0 关闭 =====
+opt_click_speech=0
+opt_idle_actions=0
+opt_auto_roam=1
+opt_hover_scale=0
+opt_gaze=0
+opt_drag_run=0
+opt_edge_snap=0
+opt_press_bounce=0
+opt_petting=0
+opt_wheel=1
+opt_sound=0
+opt_balance_alert=1
+opt_budget_alert=1
+
+# 每日预算提醒
+daily_budget=1
+budget_alert_date=

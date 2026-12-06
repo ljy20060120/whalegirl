@@ -1,0 +1,18 @@
+{
+  "cell": [
+    145,
+    198
+  ],
+  "states": {
+    "idle": 6,
+    "runright": 8,
+    "runleft": 8,
+    "waving": 4,
+    "jumping": 5,
+    "failed": 8,
+    "waiting": 6,
+    "running": 6,
+    "review": 6
+  },
+  "look_directions": 16
+}

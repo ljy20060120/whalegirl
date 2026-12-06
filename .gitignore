@@ -1,0 +1,28 @@
+# ===== 构建产物 =====
+bin/
+obj/
+build/
+dist/
+
+# ===== 可执行文件与安装包 =====
+*.exe
+*.exe.last-build
+*.msi
+*.zip
+
+# ===== 本地配置（含个人偏好与路径，不上传）=====
+config.ini
+
+# ===== 日志与崩溃记录 =====
+*.log
+日志.txt
+crash.log
+
+# ===== 备份目录 =====
+.backup/
+backup-*/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
